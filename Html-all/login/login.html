@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PruSave</title>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-header">
+            <h2>Selamat Datang</h2>
+            <p>Login ke akun PruSave Anda</p>
+        </div>
+        
+        <form class="login-form" id="loginForm">
+            <div id="loginMessage" class="message"></div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" 
+                       placeholder="Masukkan email Anda" required>
+                <div class="error-message" id="emailError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="password-toggle">
+                    <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+                </div>
+                <div class="error-message" id="passwordError"></div>
+            </div>
+            
+            <button type="submit" class="btn-login" id="loginBtn">
+                <span id="btnText">Login</span>
+            </button>
+            
+            <div class="login-footer">
+                <p>Belum punya akun? <a href="signup.html">Daftar sekarang</a></p>
+                <a href="../home/index.html" class="back-home">← Kembali ke Beranda</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

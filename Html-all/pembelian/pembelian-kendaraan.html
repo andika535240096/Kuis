@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelian Asuransi Mobil - PruSave</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../JS-all/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="" class="logo">
+                    <div class="logo-icon">PS</div>
+                    <h1>PruSave</h1>
+                </a>
+                <nav>
+                    <a href="../home/index.html">Beranda</a>
+                    <a href="../detail/detail-mobil.html">Kembali</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container purchase-form">
+        <h1>Formulir Pembelian Asuransi Mobil</h1>
+        
+        <form id="carInsuranceForm" class="insurance-form">
+            <div class="form-section">
+                <h2>Data Kendaraan</h2>
+                
+                <div class="form-group">
+                    <label for="carBrand">Merk Mobil</label>
+                    <input type="text" id="carBrand" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="carType">Jenis Mobil</label>
+                    <input type="text" id="carType" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="carYear">Tahun Pembuatan</label>
+                    <input type="number" id="carYear" min="1980" max="2025" placeholder="1980-2025" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="carPrice">Harga Mobil</label>
+                    <input type="number" id="carPrice" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="licensePlate">Nomor Plat</label>
+                    <input type="text" id="licensePlate" placeholder="B 123 ABC" style="text-transform: uppercase;" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="engineNumber">Nomor Mesin</label>
+                    <input type="text" id="engineNumber" style="text-transform: uppercase;" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="chassisNumber">Nomor Rangka</label>
+                    <input type="text" id="chassisNumber" style="text-transform: uppercase;" required>  
+                </div>
+
+                <div class="form-group">
+                    <label for="ownerName">Nama Pemilik</label>
+                    <input type="text" id="ownerName" required>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Foto Kendaraan</h2>
+                
+                <div class="photo-upload-grid">
+                    <div class="form-group">
+                        <label for="frontPhoto">Tampak Depan</label>
+                        <input type="file" id="frontPhoto" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="backPhoto">Tampak Belakang</label>
+                        <input type="file" id="backPhoto" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="leftPhoto">Tampak Kiri</label>
+                        <input type="file" id="leftPhoto" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rightPhoto">Tampak Kanan</label>
+                        <input type="file" id="rightPhoto" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dashboardPhoto">Dashboard</label>
+                        <input type="file" id="dashboardPhoto" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enginePhoto">Mesin</label>
+                        <input type="file" id="enginePhoto" accept="image/*" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="premium-section">
+                <h2>Perhitungan Premi</h2>
+                <div id="premiumCalculation" class="premium-display">
+                    <p>Premi Tahunan: <span id="premiumAmount"></span></p>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="checkoutButton" class="btn-primary">Lanjut ke Pembayaran</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

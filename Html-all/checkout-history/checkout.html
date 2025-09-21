@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Pembayaran - PruSave</title>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="" class="logo">
+                    <div class="logo-icon">PS</div>
+                    <h1>PruSave</h1>
+                </a>
+                <nav>
+                    <a href="../home/index.html">Beranda</a>
+                    <a href="javascript:history.back()">Kembali</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container checkout-form">
+        <h1>Pembayaran Asuransi</h1>
+        
+        <div class="checkout-details">
+            <h2>Detail Pembayaran</h2>
+            <div class="premium-info">
+                <p>Total Pembayaran: <span id="totalPayment"></span></p>
+            </div>
+        </div>
+
+        <form id="paymentForm" class="payment-form">
+            <div class="form-section">
+                <h2>Metode Pembayaran</h2>
+                <div class="payment-methods">
+                    <div class="payment-option">
+                        <input type="radio" id="bca" name="paymentMethod" value="bca" required>
+                        <label for="bca">Transfer BCA</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="mandiri" name="paymentMethod" value="mandiri">
+                        <label for="mandiri">Transfer Mandiri</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="bni" name="paymentMethod" value="bni">
+                        <label for="bni">Transfer BNI</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Bayar Sekarang</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="../../JS-all/script.js"></script>
+</body>
+</html>

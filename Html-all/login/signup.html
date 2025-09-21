@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PruSave</title>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body class="signup-page">
+    <div class="signup-container">
+        <div class="signup-header">
+            <h2>Daftar Akun Baru</h2>
+            <p>Bergabung dengan PruSave untuk perlindungan terbaik</p>
+        </div>
+        
+        <form class="signup-form" id="signupForm">
+            <div id="signupMessage" class="message"></div>
+            
+            <!-- Nama Lengkap -->
+            <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input type="text" 
+                id="name" 
+                name="name" 
+                placeholder="Masukkan nama lengkap" required>
+                <div class="input-hint">Min. 3 karakter, maks. 32 karakter, tanpa angka</div>
+                <div class="error-message" id="nameError"></div>
+            </div>
+            
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" 
+                id="email" 
+                name="email" 
+                placeholder="contoh@email.com" 
+                required>
+                <div class="error-message" id="emailError"></div>
+            </div>
+
+            <!-- Nomor HP -->
+            <div class="form-group">
+                <label for="phone">Nomor Handphone</label>
+                <input type="tel" 
+                id="phone" 
+                name="phone" 
+                placeholder="08xxxxxxxxxx" 
+                required>
+                <div class="input-hint">Format: 08xx, 10-16 digit</div>
+                <div class="error-message" id="phoneError"></div>
+            </div>
+            
+            <!-- Password -->
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="password-toggle">
+                    <input type="password" 
+                    id="password" 
+                    name="password" 
+                    placeholder="Minimal 8 karakter" 
+                    required> 
+                </div>
+                <div class="password-strength" id="passwordStrength"></div>
+                <div class="error-message" id="passwordError"></div>
+            </div>
+            
+            <!-- Konfirmasi Password -->
+            <div class="form-group">
+                <label for="confirmPassword">Konfirmasi Password</label>
+                <div class="password-toggle">
+                    <input 
+                    type="password" 
+                    id="confirmPassword" 
+                    name="confirmPassword" 
+                    placeholder="Ulangi password" 
+                    required>
+                </div>
+                <div class="error-message" id="confirmPasswordError"></div>
+            </div>
+            
+            <button type="submit" class="btn-signup" id="signupBtn">
+                <span id="btnText">Daftar Sekarang</span>
+            </button>
+            
+            <div class="signup-footer">
+                <p>Sudah punya akun? <a href="login.html">Login di sini</a></p>
+                <a href="../home/index.html" class="back-home">← Kembali ke Beranda</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
